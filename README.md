@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -149,6 +149,7 @@
 - **[iamRapid STL Repair](https://iamrapid.com/tools/repair-3d-file/)** 🆓 🌐 — Diagnoses and repairs STL/OBJ meshes locally in the browser — nothing gets uploaded. `STL · OBJ`
 - **[Online 3D Viewer](https://3dviewer.net/)** 🆓 🔓 🌐 🪄 — Open-source viewer for STL, 3MF, OBJ, STEP and more, right in the browser — quick look and measure without installing anything. `STL · 3MF · OBJ · STEP`
 - **[ImageToStl](https://imagetostl.com/)** 🆓 🌐 🪄 — Browser converters between almost any 3D and image format: SVG/PNG to STL, STEP/OBJ/3MF/GLB to STL and back. `STL · OBJ · 3MF · STEP`
+- **[OnlineCADTools STEP to STL](https://onlinecadtools.com/en/tools/step-to-stl)** 🆓 🌐 🪄 — Tessellates a STEP file locally, displays a bounding-size comparison, and downloads binary or ASCII STL for slicing. `STEP · STL`
 - **[MeshLab](https://www.meshlab.net/)** 🆓 🔓 — Swiss-army knife for meshes: cleanup, decimation, remeshing, measuring scans. `STL · OBJ · PLY`
 - **[Meshmixer](https://meshmixer.com/)** 🆓 — Classic for hollowing, cutting, tree supports and sculpt fixes. No longer developed, but still downloadable. `STL · OBJ`
 - **[MeshInspector](https://meshinspector.com/feature/stl-file-repair/)** 💶 🌐 — Free in-browser repair tools without sign-up (fill holes, flip normals, fix tunnels, simplify); automatic healing and a desktop app for big scans are paid. `STL · OBJ · PLY · 3MF`
