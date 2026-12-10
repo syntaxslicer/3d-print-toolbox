@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -158,6 +158,7 @@
 - **[Detessellate](https://github.com/DesignWeaver3D/Detessellate)** 🆓 🔓 — FreeCAD macro workbench for turning STL/3MF meshes back into editable solids: align, mesh-to-body, auto-generate and clean coplanar sketches, then finish in PartDesign. `STEP`
 - **[BumpMesh](https://www.bumpmesh.com/)** 🆓 🔓 🌐 🪄 — CNC Kitchen's texture tool: bakes real displacement textures (knurl, leather, wood…) onto STL/3MF/STEP models — a better fuzzy skin. Runs locally in the browser. `STL · 3MF`
 - **[ScanRuler](https://scanruler.com/)** 🆓 🌐 — CNC Kitchen's scan analysis tool: fit spheres, cylinders and planes to a 3D scan, measure it, map deviation from CAD and check wall thickness. Runs locally in the browser.
+- **[ShapeBench](https://shapebench.app/)** 🆓 🌐 🪄 — 3D Builder-style editor in the browser: open STL/3MF/OBJ/PLY (keeps Bambu/Prusa 3MF colours), fill holes, cut, combine, simplify, mirror and resize, then save STL, 3MF or OBJ. Files stay on your computer. `STL · 3MF · OBJ · PLY`
 
 ## 🖥️ Printer Control & Monitoring
 
