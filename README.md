@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -59,6 +59,7 @@
 - **[PartCAD](https://partcad.readthedocs.io/en/latest/)** 🆓 🔓 🧑‍💻 — Package manager for CAD: version, share and reuse build123d/CadQuery/OpenSCAD parts across projects.
 - **[blendquery](https://github.com/uki-dev/blendquery)** 🆓 🔓 🧑‍💻 — Run build123d/CadQuery scripts inside Blender and keep them parametric there.
 - **[Blender](https://www.blender.org/)** 🆓 🔓 — Sculpting and organic modelling for figures and art pieces; ships a 3D-Print Toolbox add-on. `STL · OBJ · 3MF`
+- **[TrueDraft CAD](https://www.truedraftcad.com/floor-plan-to-stl)** 💶 🔓 🌐 🪄 — Open-source browser 2D/3D architectural floor plan editor that exports watertight 1:50 to 1:200 scale-model STL meshes (stacked or split-by-floor), AutoCAD DXF, and OBJ with no signup required to draft. `STL · OBJ · DXF · PDF`
 
 ## 🗂️ Model Libraries
 
