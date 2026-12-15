@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**138 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -84,6 +84,7 @@
 - **[Gridfinity Bin Generator (Bouwens)](https://gridfinity.bouwens.co/)** 🆓 🌐 🪄 — CadQuery-based bin and baseplate generator — exports STEP as well as STL, so you can keep editing. `STL · STEP`
 - **[Gridfinity Layout Tool](https://gridfinitylayouttool.com/)** 🆓 🌐 🪄 — Plan a whole drawer and generate bins and baseplates in the browser; works offline once loaded. `STL · STEP · 3MF`
 - **[Tooltrace](https://www.tooltrace.ai/)** 💶 🌐 🪄 — Photograph tools on an A4/Letter sheet; AI traces the outlines and builds a Gridfinity insert or shadow-box foam layout. `STL · DXF · SVG`
+- **[MakeGridfinity](https://makegridfinity.cc/gridfinity-generator-from-image)** 💶 🌐 🪄 — Trace a tool photo or import an SVG, check a full-size paper template and export a Gridfinity insert. `STL · 3MF · PDF`
 - **[GridFlock](https://github.com/yawkat/gridflock)** 🆓 🔓 — Splits large Gridfinity baseplates into puzzle-locking pieces that fit small print beds. `STL`
 
 ## 🏷️ Text, Tags & QR
@@ -146,6 +147,7 @@
 ## 🩹 Mesh Repair & Reverse Engineering
 
 - **[Formware Online STL Repair](https://www.formware.co/onlinestlrepair)** 🆓 🌐 🪄 — Upload a broken STL, get it back watertight: holes, flipped normals, non-manifold edges. `STL`
+- **[STL to STEP Converter](https://stltostepconverter.org/stl-repair-online)** 💶 🌐 🪄 — Inspect open and non-manifold edges locally in a browser, compare a repaired mesh with the original and export edge coordinates. `STL · CSV`
 - **[iamRapid STL Repair](https://iamrapid.com/tools/repair-3d-file/)** 🆓 🌐 — Diagnoses and repairs STL/OBJ meshes locally in the browser — nothing gets uploaded. `STL · OBJ`
 - **[Online 3D Viewer](https://3dviewer.net/)** 🆓 🔓 🌐 🪄 — Open-source viewer for STL, 3MF, OBJ, STEP and more, right in the browser — quick look and measure without installing anything. `STL · 3MF · OBJ · STEP`
 - **[ImageToStl](https://imagetostl.com/)** 🆓 🌐 🪄 — Browser converters between almost any 3D and image format: SVG/PNG to STL, STEP/OBJ/3MF/GLB to STL and back. `STL · OBJ · 3MF · STEP`
