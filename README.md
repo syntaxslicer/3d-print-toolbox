@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -105,6 +105,7 @@
 
 - **[Terrain2STL](https://jthatch.com/Terrain2STL/)** 🆓 🔓 🌐 🪄 — Draw a box on a world map and download the terrain as an STL. Global coverage. `STL`
 - **[TouchTerrain](https://touchterrain.geol.iastate.edu/)** 🆓 🔓 🌐 🪄 — Research-grade terrain models from elevation data, with tiling for prints bigger than your bed. `STL · OBJ`
+- **[City3DPrint](https://city3dprint.com/)** 💶 🌐 🪄 — Select city blocks on a map and preview a printable model of the buildings and waterways before buying the files. `STL · 3MF · OBJ`
 - **[CADMAPPER](https://cadmapper.com/)** 💶 🌐 — City blocks with buildings from OpenStreetMap — free up to 1 km². Exports CAD formats you convert before slicing. `DXF · SKP`
 
 ## ⚙️ Mechanical & Parametric
