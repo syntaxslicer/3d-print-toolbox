@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -43,6 +43,7 @@
 ## 📐 CAD & Modelling
 
 - **[Tinkercad](https://www.tinkercad.com/)** 🆓 🌐 🔑 — Drag-and-drop CAD in the browser — the easiest start for simple functional parts and beginners. `STL · OBJ`
+- **[Sculta Studio](https://sculta.org/)** 💶 🌐 — Edit dimensions on browser-based parametric models, preview the part, and export it locally for slicing or further CAD work. `STL · 3MF · STEP`
 - **[Onshape](https://www.onshape.com/)** 💶 🌐 🔑 — Full parametric CAD in the browser. Free plan for hobbyists, documents are public. `STL · STEP · 3MF`
 - **[Fusion](https://www.autodesk.com/products/fusion-360/personal)** 💶 🔑 — Autodesk's parametric CAD/CAM; free for personal, non-commercial use with some limits. `STL · STEP · 3MF`
 - **[FreeCAD](https://www.freecad.org/)** 🆓 🔓 — Open-source parametric CAD; version 1.x fixed the topological naming problem and made it much more usable. `STL · STEP · 3MF`
