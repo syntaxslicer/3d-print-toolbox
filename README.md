@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -83,6 +83,7 @@
 - **[Perplexing Labs Gridfinity Generator](https://gridfinity.perplexinglabs.com/)** 🆓 🌐 🪄 — The most complete Gridfinity web UI: bins, baseplates, lids and rugged boxes, backed by Gridfinity Rebuilt and Extended. `STL`
 - **[Gridfinity Bin Generator (Bouwens)](https://gridfinity.bouwens.co/)** 🆓 🌐 🪄 — CadQuery-based bin and baseplate generator — exports STEP as well as STL, so you can keep editing. `STL · STEP`
 - **[Gridfinity Layout Tool](https://gridfinitylayouttool.com/)** 🆓 🌐 🪄 — Plan a whole drawer and generate bins and baseplates in the browser; works offline once loaded. `STL · STEP · 3MF`
+- **[Gridfinity Generator](https://gridfinitygenerator.net/)** 💶 🌐 🪄 — Lay out bins in a drawer and split the baseplate into numbered tiles that fit your printer bed. `STL · 3MF`
 - **[Tooltrace](https://www.tooltrace.ai/)** 💶 🌐 🪄 — Photograph tools on an A4/Letter sheet; AI traces the outlines and builds a Gridfinity insert or shadow-box foam layout. `STL · DXF · SVG`
 - **[GridFlock](https://github.com/yawkat/gridflock)** 🆓 🔓 — Splits large Gridfinity baseplates into puzzle-locking pieces that fit small print beds. `STL`
 
