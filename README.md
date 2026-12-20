@@ -98,7 +98,7 @@
 - **[ItsLitho](https://itslitho.com/)** 💶 🌐 🪄 — Feature-rich lithophane maker: flat, curved, lamps, night lights and globes, with a built-in image editor. `STL · 3MF`
 - **[3DP.Rocks Lithophane](https://3dp.rocks/lithophane/)** 🆓 🔓 🌐 🪄 — Fast, minimal lithophane generator with gamma/thickness controls and backlit preview. `STL`
 - **[Lithophane Maker](https://www.lithophanemaker.com/)** 🆓 🌐 🪄 — Lots of lithophane shapes — lamps, ceiling-fan covers, night lights, ornaments. `STL`
-- **[CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker)** 🆓 🌐 🪄 🔑 — Turn a photo into a flat or curved lithophane with a built-in base and adjustable wall thickness (Google sign-in for STL download). `STL`
+- **[CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker)** 🆓 🌐 🪄 — Turn a photo into a flat or curved lithophane with a built-in base and adjustable wall thickness. `STL`
 - **[Cookiecad Designer](https://cookiecad.com/designer)** 💶 🌐 🪄 — Trace an image into cookie cutters, stamps, embossers, stencils or cake toppers, with a PDF size check. `STL · OBJ · 3MF`
 - **[MakerWorld MakerLab](https://makerworld.com/makerlab)** 🆓 🌐 🪄 🔑 — Bambu's playground of free generators: PrintMon (AI figures), lithophanes, lanterns, pixel puzzles, keychains and more — printer-agnostic exports. `3MF · STL`
 
