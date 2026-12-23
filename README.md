@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -189,6 +189,7 @@
 - **[FilamentColors.xyz](https://filamentcolors.xyz/)** 🆓 🔓 🌐 — Library of real, photographed filament swatches with color matching — find which filament actually matches a target color.
 - **[Prusa Material Guide](https://help.prusa3d.com/materials)** 🆓 🌐 — Per-material cheat sheets: temperatures, bed surface, strengths, drying and safety notes.
 - **[Omni 3D Printing Cost Calculator](https://www.omnicalculator.com/other/3d-printing)** 🆓 🌐 — Quick estimate of filament, electricity and machine cost per print.
+- **[Voxel3D Printing Cost Calculator](https://voxel3d.app/3d-printing-cost-calculator)** 🆓 🌐 — Browser calculator for estimating filament, electricity, machine time, labor and failed-print allowance before pricing a print.
 
 ## 🎯 Calibration & G-code
 
