@@ -135,7 +135,7 @@
 - **[Meshy](https://www.meshy.ai/)** 💶 🌐 🔑 — Text- and image-to-3D with remeshing and repair. Free tier is limited and non-commercial. `STL · OBJ · GLB`
 - **[Tripo](https://www.tripo3d.ai/)** 💶 🌐 🔑 — Image- and text-to-3D with good topology and segmentation. Monthly free credits. `STL · OBJ · GLB`
 - **[Zoo Design Studio](https://zoo.dev/)** 💶 🌐 🔑 — Text-to-CAD and code-CAD (KCL) that outputs real B-rep geometry instead of meshes. `STEP · STL`
-- **[Stlify AI](https://stlify.ai/)** 💶 🌐 🪄 🔑 — Turns one photo into a printable model with millimeter sizing and an optional flat base, from US$1.99 per model. `STL · OBJ · GLB`
+- **[Stlify AI](https://stlify.ai/)** 💶 🌐 🪄 🔑 — Turns one photo into a printable model with millimeter sizing and an optional flat base. Paid: first model US$1.99, no subscription. `STL · OBJ · GLB`
 
 ## 📷 3D Scanning
 
