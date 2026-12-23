@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -186,6 +186,7 @@
 - **[Open Filament Database](https://openfilamentdatabase.org/)** 🆓 🔓 🌐 — Community-maintained, MIT-licensed database of filament brands, products and stores with a public API — a neutral data source for apps and spool managers.
 - **[SpoolmanDB](https://github.com/Donkie/SpoolmanDB)** 🆓 🔓 🌐 — Open filament catalog (brand, material, color, density, spool weight) that Spoolman uses to prefill new spools.
 - **[3D Filament Profiles](https://3dfilamentprofiles.com/)** 💶 🌐 — Searchable filament catalog with community print settings, colors and spool data, plus personal inventory tracking.
+- **[SliceSpec](https://slicespec.com/)** 🆓 🌐 — Calculates starting temperatures, volumetric flow and nozzle-adjusted profiles for FDM (OrcaSlicer .json), resin (CHITUBOX .cfgx) and laser (LightBurn .clb), plus printer comparisons.
 - **[FilamentColors.xyz](https://filamentcolors.xyz/)** 🆓 🔓 🌐 — Library of real, photographed filament swatches with color matching — find which filament actually matches a target color.
 - **[Prusa Material Guide](https://help.prusa3d.com/materials)** 🆓 🌐 — Per-material cheat sheets: temperatures, bed surface, strengths, drying and safety notes.
 - **[Omni 3D Printing Cost Calculator](https://www.omnicalculator.com/other/3d-printing)** 🆓 🌐 — Quick estimate of filament, electricity and machine cost per print.
