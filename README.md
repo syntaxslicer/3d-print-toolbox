@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -73,6 +73,7 @@
 
 - **[Bento3D](https://bento3d.design/)** 🆓 🌐 🪄 — Design partitioned trays and matching hinged boxes to the millimeter, with a live 3D preview and STL export. `STL`
 - **[PrintPal Bin Generator](https://www.printpal.io/tools/bin-generator)** 🆓 🌐 🪄 — Sorting trays and drawer bins with a rows × columns grid, wall/floor thickness and corner radius. `STL`
+- **[Tool Drawer Tray Generator](https://garagestoragehub.com/worksheets/drawer-tray-generator/)** 🆓 🌐 🪄 — Sizes a divided tray for an existing drawer gap and exports a thin fit-test frame or the full tray as STL. `STL`
 - **[MakerWorld Parametric Model Maker](https://makerworld.com/makerlab/parametricModelMaker)** 🆓 🌐 🪄 🔑 — Runs OpenSCAD models in the browser. Thousands of community generators for boxes, enclosures, trays, gears and name tags. `STL · 3MF`
 - **[openGrid Tile Generator](https://makerworld.com/en/models/1304337-opengrid-tile-generator)** 🆓 🌐 🪄 🔑 — Generates openGrid wall/desk panels in any size for the open-source openGrid mounting system — the board everything else clips onto. `STL · 3MF`
 - **[Parametric Multiboard Generator](https://makerworld.com/models/2238855)** 🆓 🌐 🪄 🔑 — Multiboard wall tiles sized to your wall and bed, generated in MakerWorld's customizer. `STL · 3MF`
