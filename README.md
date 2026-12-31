@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -100,6 +100,7 @@
 - **[Lithophane Maker](https://www.lithophanemaker.com/)** 🆓 🌐 🪄 — Lots of lithophane shapes — lamps, ceiling-fan covers, night lights, ornaments. `STL`
 - **[Cookiecad Designer](https://cookiecad.com/designer)** 💶 🌐 🪄 — Trace an image into cookie cutters, stamps, embossers, stencils or cake toppers, with a PDF size check. `STL · OBJ · 3MF`
 - **[MakerWorld MakerLab](https://makerworld.com/makerlab)** 🆓 🌐 🪄 🔑 — Bambu's playground of free generators: PrintMon (AI figures), lithophanes, lanterns, pixel puzzles, keychains and more — printer-agnostic exports. `3MF · STL`
+- **[TrueTrace 1:1](https://truetrace.glafentech.com)** 💶 🌐 🪄 — Browser tool that traces a phone photo of a flat part on Letter or A4 paper and exports true-scale files for 3D printing or cutting, while the photo stays in the browser. `STL · DXF · SVG · PDF`
 
 ## 🗺️ Maps & Terrain
 
